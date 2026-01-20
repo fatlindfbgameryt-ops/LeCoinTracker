@@ -1,16 +1,14 @@
-# React + Vite
+# Le Coin Tracker
+- Created by Me and my Friend!
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sources used: React with Vite. API from coinlore.
 
-Currently, two official plugins are available:
+# What is this about?
+It's a project that handles everything we've learned for react. Routing, Hooks, fetching, all of that in one place and from that we introduced: A Cryptotracker with its very own database(json).
+Manipulatable with all CRUD Operations and it shows on a chart.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# What have I learned?
+React is a huge help with States, Effects and more. I've understood, how react makes a website much better because of the routing options and all of the hooks it has to offer.
+I can now use States, Effects, Params and much more and even create my own json database and take use of it.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Thanks for taking your time to read this! I wonder what my future me will create further.
